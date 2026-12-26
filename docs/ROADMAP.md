@@ -1,6 +1,6 @@
 # Vulcan-Gear — Roadmap
 
-Cập nhật: 27/12/2026 · Phiên bản: 0.9.0 · 566 pytest + 141 vitest pass; 21 test live với SOLIDWORKS 2026 SP3.2 chạy lần cuối ở 0.8.0 (phần dựng không đổi) · chưa có git repo.
+Cập nhật: 27/12/2026 · Phiên bản: 0.9.0 · 566 pytest + 141 vitest pass; 21 test live với SOLIDWORKS 2026 SP3.2 chạy lần cuối ở 0.8.0 (phần dựng không đổi) · repo `TanPhan97/Vulcan-Gear` (master, private).
 
 **Mục tiêu**: nhập thông số bánh răng → xem 3D ngay khi gõ → dựng part/assembly gốc (feature thật, sửa được) trong
 SOLIDWORKS 2026 trở lên. Tham khảo: GearTrax. Giao diện theo `vulcan_ui_standard.md`.
@@ -108,7 +108,6 @@ thể tích lệch < 0.01 %, giao thoa của cặp ≈ 0, quay một bánh thì 
 | In thử / gia công thử một cặp bánh răng và một puli mỗi họ đai, đo lại (công cụ: Hiển thị → Kiểm tra bánh đã gia công) | Chưa có số đo thật nào để xác nhận mô hình |
 | Đối chiếu K1 cấp 9–11 với bản ISO 6336-1 đầy đủ (phải mua) | Phần duy nhất của bảng KV chưa có nguồn miễn phí |
 | Thử bộ cài cho mọi người dùng (cần quyền quản trị), thử SpaceMouse thật | Các phần chưa kiểm được trên máy phát triển |
-| Tạo git repo cho mã nguồn | Dự án duy nhất chưa có lịch sử và bản sao từ xa |
 
 **Đã bỏ**: dây đai/xích chạy trong Motion Study không cần add-in. SOLIDWORKS không có mate nào nối vị trí trên đường dẫn với góc
 quay của bánh; động cơ theo path mate chỉ có trong Motion Analysis (bản Premium).

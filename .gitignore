@@ -8,6 +8,7 @@ frontend/dist/
 *.tsbuildinfo
 .cache/
 /build/
+/addin/bin/
 /dist/
 projects/
 Thumbs.db
