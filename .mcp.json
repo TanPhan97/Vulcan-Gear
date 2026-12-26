@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "vulcan-gear": {
+      "type": "stdio",
+      "command": ".venv/Scripts/vulcan-gear.exe",
+      "args": ["mcp"],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

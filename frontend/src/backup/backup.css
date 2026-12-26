@@ -1,0 +1,51 @@
+/* Dialogs of src/backup, on the colour tokens of theme.ts (vulcan_ui_standard §1, §4). */
+.bk-dialog { padding: 14px 18px; border: 1px solid var(--border); border-radius: 8px; max-width: 92vw;
+  max-height: 86vh; background: var(--panel); color: var(--text); outline: none;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.45); }
+.bk-dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+.bk-title { font-size: 11pt; font-weight: 600; margin-bottom: 12px; }
+.bk-body { display: flex; flex-direction: column; gap: 8px; overflow-wrap: anywhere; }
+.bk-foot { display: flex; justify-content: flex-end; gap: 6px; margin-top: 16px; }
+.bk-foot .bk-left { margin-right: auto; }
+
+.bk-btn { font: inherit; color: var(--text); background: var(--raised); border: 1px solid var(--border);
+  border-radius: 5px; padding: 4px 12px; min-height: 28px; white-space: nowrap; cursor: pointer; }
+.bk-btn:hover:not(:disabled) { background: var(--hover); }
+.bk-btn:disabled { color: var(--muted); cursor: default; }
+.bk-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+button.bk-btn.primary { background: var(--accent); color: var(--accent-text); border: 1px solid var(--accent);
+  font-weight: 600; padding: 4px 12px; }
+button.bk-btn.primary:hover:not(:disabled) { background: var(--accent-hover); }
+button.bk-btn.primary:disabled { background: var(--border); border-color: var(--border); color: var(--muted); }
+
+.bk-dialog select, .bk-card input[type="text"], .bk-card input[type="number"] { font: inherit;
+  color: var(--text); background: var(--base); border: 1px solid var(--border); border-radius: 4px;
+  padding: 3px 6px; min-height: 28px; outline: none; }
+.bk-dialog select:focus, .bk-card input:focus { border-color: var(--accent); }
+.bk-card input[type="checkbox"] { width: auto; margin: 0; accent-color: var(--accent); }
+
+.bk-card { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--border);
+  margin-top: 4px; padding-top: 10px; }
+.bk-card-title { font-size: 8.5pt; font-weight: 600; color: var(--muted); letter-spacing: 0.5px;
+  text-transform: uppercase; }
+.bk-row { display: grid; grid-template-columns: 1fr 64px 52px; align-items: center; gap: 8px; }
+.bk-card .bk-row label { display: flex; flex-direction: row; align-items: center; gap: 6px; font-size: inherit;
+  font-weight: normal; color: var(--text); }
+.bk-row input[type="number"] { width: 100%; }
+.bk-label { font-size: inherit; font-weight: normal; color: var(--text); }
+.bk-line { display: flex; align-items: center; gap: 6px; }
+.bk-line input { flex: 1; min-width: 0; }
+.bk-path { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-size: 8.5pt; color: var(--muted); }
+.bk-text { white-space: pre-line; }
+.bk-hint { font-size: 8.5pt; color: var(--muted); }
+.bk-error { font-size: 8.5pt; color: var(--danger); overflow-wrap: anywhere; }
+
+.bk-list { background: var(--base); border: 1px solid var(--border); border-radius: 4px; max-height: 260px;
+  min-height: 60px; overflow: auto; }
+.bk-item { display: flex; justify-content: space-between; gap: 16px; padding: 4px 8px; cursor: default;
+  user-select: none; }
+.bk-item:nth-child(even) { background: var(--alt); }
+.bk-item:hover:not(.on):not(.bk-list-head) { background: var(--hover); }
+.bk-item.on { background: var(--selection); }
+.bk-list-head { position: sticky; top: 0; background: var(--raised); color: var(--muted); font-weight: 600; }

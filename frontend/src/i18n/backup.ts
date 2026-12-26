@@ -1,0 +1,43 @@
+/** Vietnamese texts of src/backup, the same words as in Vulcan FEA and Plastic (bk_* keys). */
+export const BACKUP: Record<string, string> = {
+  "Autosave & backup": "Tự lưu & backup",
+  "Recovery copy of unsaved work, every": "Ghi bản khôi phục cho phần chưa lưu, mỗi",
+  "min": "phút",
+  "Earlier versions of saved files, at most": "Giữ phiên bản cũ của file đã lưu, tối đa",
+  "versions": "bản",
+  "Backup folder": "Thư mục backup",
+  "Browse…": "Chọn…",
+  "Default": "Mặc định",
+  "Open folder": "Mở thư mục",
+  "Versions go to {path}": "Phiên bản cũ nằm ở {path}",
+  "Last problem: {error}": "Sự cố gần nhất: {error}",
+  "Enter a full path, for example D:\\Backup.": "Nhập đường dẫn đầy đủ, ví dụ D:\\Backup.",
+  "This backup folder cannot be used: {error}": "Không dùng được thư mục backup này: {error}",
+  "The backup settings could not be saved: {error}": "Không lưu được cài đặt backup: {error}",
+  "Unsaved changes": "Thay đổi chưa lưu",
+  "Save the changes to {name}?": "Lưu thay đổi của {name}?",
+  "Save": "Lưu",
+  "Don't save": "Không lưu",
+  "Cancel": "Huỷ",
+  "Still running": "Đang chạy",
+  "Close anyway": "Vẫn đóng",
+  "Restore from backup…": "Khôi phục từ backup…",
+  "Restore from backup": "Khôi phục từ backup",
+  "Saved at": "Thời điểm lưu",
+  "File size": "Dung lượng",
+  "Open this version": "Mở phiên bản này",
+  "The version opens as an unsaved copy. The original file changes only when you save over it.":
+    "Phiên bản được mở thành bản sao chưa lưu. File gốc chỉ thay đổi khi bạn lưu đè lên nó.",
+  "No backups yet. A version is added each time a file is opened or saved.":
+    "Chưa có backup. Mỗi lần mở hoặc lưu file, phần mềm thêm một phiên bản.",
+  "Recover unsaved work": "Khôi phục phần chưa lưu",
+  "The app did not close normally. This work was not saved:":
+    "Phần mềm đã không đóng bình thường. Phần sau chưa được lưu:",
+  "Restore": "Khôi phục",
+  "Discard": "Bỏ",
+  "Ask me later": "Để sau",
+  "Delete this recovery copy? This cannot be undone.":
+    "Xoá bản khôi phục này? Không thể hoàn tác.",
+  "(never saved)": "(chưa lưu lần nào)",
+  "Delete": "Xoá",
+};
