@@ -1,6 +1,6 @@
 # Vulcan-Gear — Roadmap
 
-Cập nhật: 27/12/2026 · Phiên bản: 0.9.0 · 566 pytest + 141 vitest pass; 21 test live với SOLIDWORKS 2026 SP3.2 chạy lần cuối ở 0.8.0 (phần dựng không đổi) · repo `TanPhan97/Vulcan-Gear` (master, private).
+Cập nhật: 27/12/2026 · Phiên bản: 0.9.0 · 566 pytest + 141 vitest pass; 21 test live với SOLIDWORKS 2026 SP3.2 chạy lần cuối ở 0.8.0 (phần dựng không đổi) · repo `TanPhan97/Vulcan-Gear` (master, public).
 
 **Mục tiêu**: nhập thông số bánh răng → xem 3D ngay khi gõ → dựng part/assembly gốc (feature thật, sửa được) trong
 SOLIDWORKS 2026 trở lên. Tham khảo: GearTrax. Giao diện theo `vulcan_ui_standard.md`.
