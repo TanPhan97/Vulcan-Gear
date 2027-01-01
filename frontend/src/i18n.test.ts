@@ -1,7 +1,7 @@
 /// <reference types="vite/client" />
 import { afterEach, describe, expect, it } from "vitest";
 import { KEYS } from "./Dialogs";
-import { setLangValue, t, tr, VI } from "./i18n";
+import { setLangValue, t, tr, trError, VI } from "./i18n";
 import { BACKUP } from "./i18n/backup";
 import { SERVER } from "./i18n/server";
 import { THEMES } from "./theme";
@@ -80,4 +80,11 @@ describe("theme", () => {
   it("light and dark define the same tokens", () => {
     expect(Object.keys(THEMES.light).sort()).toEqual(Object.keys(THEMES.dark).sort());
   });
+});
+
+it("errors with a name in them are translated", () => {
+  setLangValue("vi");
+  expect(trError("Cannot write a.pdf: it is open in another program or write-protected")).toContain("Không ghi được a.pdf");
+  expect(trError("The folder D:\\x (1) does not exist")).toBe("Thư mục D:\\x (1) không tồn tại");
+  expect(trError("Something else")).toBe("Something else");
 });

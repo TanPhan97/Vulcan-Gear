@@ -72,8 +72,8 @@ export default function DrawingDialog({ close }: { close: () => void }) {
             <option value="first">{t("First angle (ISO)")}</option>
             <option value="third">{t("Third angle (ASME)")}</option>
           </select>
-          <h4>{t("Teeth")}</h4>
-          <select aria-label={t("Teeth")} value={o.teeth} onChange={(e) => set({ teeth: e.target.value as DrawingOptions["teeth"] })}>
+          <h4>{t("Tooth drawing")}</h4>
+          <select aria-label={t("Tooth drawing")} value={o.teeth} onChange={(e) => set({ teeth: e.target.value as DrawingOptions["teeth"] })}>
             <option value="true">{t("True shape, for cutting")}</option>
             <option value="simple">{t("Simplified, as in ISO 2203")}</option>
           </select>

@@ -1838,7 +1838,7 @@ wheels = [
 
 [[package]]
 name = "vulcan-gear"
-version = "0.9.0"
+version = "0.9.1"
 source = { editable = "." }
 dependencies = [
     { name = "ezdxf" },

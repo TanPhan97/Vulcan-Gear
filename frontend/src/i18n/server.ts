@@ -118,5 +118,6 @@ export const SERVER: Record<string, string> = {
   "The design has errors: correct them first": "Thiết kế còn lỗi: hãy sửa trước",
   "Choose a folder: the parts of an assembly have to be saved": "Hãy chọn thư mục: cụm lắp cần part đã lưu",
   "The folder {folder} does not exist": "Thư mục {folder} không tồn tại",
+  "This folder is for backups, choose another one": "Thư mục này dành cho backup, hãy chọn thư mục khác",
   "Too many files with this name in {folder}": "Quá nhiều file trùng tên trong {folder}",
 };

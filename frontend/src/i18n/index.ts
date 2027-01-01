@@ -81,6 +81,9 @@ export const VI: Record<string, string> = {
   "Gear 2 (ring)": "Bánh 2 (vành răng)",
   "Rack": "Thanh răng",
   "Teeth": "Số răng",
+  "Tooth drawing": "Cách vẽ răng",
+  "Cannot write {file}: it is open in another program or write-protected": "Không ghi được {file}: file đang mở trong phần mềm khác hoặc bị khoá ghi",
+  "{file} was changed outside this window": "{file} đã bị thay đổi bên ngoài cửa sổ này",
   "Tooth spaces": "Số rãnh răng",
   "Profile shift x": "Hệ số dịch chỉnh x",
   "Calculated from the centre distance": "Tính từ khoảng cách trục",
@@ -612,6 +615,23 @@ export const getLang = (): Lang => currentLang;
 export function t(key: string, vars?: Record<string, string | number>): string {
   const text = currentLang === "vi" ? (VI[key] ?? key) : key;
   return vars ? text.replace(/\{(\w+)\}/g, (all, name: string) => String(vars[name] ?? all)) : text;
+}
+
+/** Errors that the server sends as finished text, with a name or path in them. */
+const FINISHED = [
+  "Cannot write {file}: it is open in another program or write-protected",
+  "This folder is for backups, choose another one",
+  "The folder {folder} does not exist",
+  "{file} was changed outside this window",
+];
+
+export function trError(text: string): string {
+  for (const key of FINISHED) {
+    const names = [...key.matchAll(/\{(\w+)\}/g)].map((m) => m[1]);
+    const found = text.match(new RegExp(`^${key.split(/\{\w+\}/).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("(.+)")}$`));
+    if (found) return t(key, Object.fromEntries(names.map((n, i) => [n, found[i + 1]])));
+  }
+  return text;
 }
 
 /** A text of the server; names of steps in it are translated too. */

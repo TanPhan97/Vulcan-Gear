@@ -1,4 +1,4 @@
-import { type Lang, t } from "./i18n";
+import { type Lang, t, trError } from "./i18n";
 import type { BuildJob, Chapter, Design, DrawingOptions, FileKind, Material, MeasuredKey, MeasuredResult, Message, Project, SwStatus } from "./types";
 
 /** The server refused; 409: the file changed outside this window. */
@@ -20,7 +20,7 @@ async function call<T>(url: string, body?: unknown, method = "POST"): Promise<T>
     throw new Error(t("Vulcan Gear does not answer. Close the window and start it again; unsaved work is offered again."));
   });
   const data = await r.json().catch(() => ({}));
-  if (!r.ok) throw new ApiError(typeof data.detail === "string" ? data.detail : `HTTP ${r.status}`, r.status);
+  if (!r.ok) throw new ApiError(typeof data.detail === "string" ? trError(data.detail) : `HTTP ${r.status}`, r.status);
   return data as T;
 }
 

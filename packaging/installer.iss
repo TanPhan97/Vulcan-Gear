@@ -5,7 +5,7 @@
 ; - Update: run the installer of the new version over the old one (same AppId).
 
 #ifndef AppVersion
-  #define AppVersion "0.9.0"
+  #define AppVersion "0.9.1"
 #endif
 #define AppName "Vulcan Gear"
 #define AppExe "VulcanGear.exe"
